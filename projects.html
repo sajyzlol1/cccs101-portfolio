@@ -33,66 +33,83 @@
         <section>
             <h2>Computational Thinking</h2>
 
-            <article>
+
+            <article class="card">
                 <h3>Artifact 1: Enrollment Form Checker</h3>
-                <p>This activity required me to create a Python program that validates student enrollment information using regular expressions. The program checks whether the student ID, section code, and mobile number follow their required formats. It also counts invalid fields and determines whether the enrollment information should be accepted or rejected.</p>
+
+                <p><strong>Context:</strong> This activity focused on using Python regular expressions to validate student enrollment information.</p>
+
+                <p><strong>What I Did:</strong> I created a Python program that checks whether the student ID, section code, and mobile number follow their required formats. The program also counts invalid fields and determines whether the enrollment information should be accepted or rejected.</p>
+
+                <p><strong>Evidence:</strong> Python code and program output showing the enrollment validation process.</p>
 
                 <p><strong>What I Learned:</strong> I learned how regular expressions can be used to validate user input and why checking the entire value is important. I also understood how conditional statements can work together to process multiple inputs and produce an overall result.</p>
             </article>
 
-            <article>
+
+            <article class="card">
                 <h3>Artifact 2: Announcement Masker</h3>
-                <p>This activity required me to develop a Python program that protects personal information in public announcements. It searches for mobile numbers and email addresses using regular expressions, replaces sensitive portions with asterisks, and generates a summary of the masked information. The program also tracks how many announcement lines were modified.</p>
+
+                <p><strong>Context:</strong> This activity focused on protecting personal information in public announcements using Python regular expressions.</p>
+
+                <p><strong>What I Did:</strong> I developed a Python program that searches for mobile numbers and email addresses using regular expressions. It replaces sensitive portions with asterisks and generates a summary of the masked information. The program also tracks how many announcement lines were modified.</p>
+
+                <p><strong>Evidence:</strong> Python code and program output showing how sensitive information is masked.</p>
 
                 <p><strong>What I Learned:</strong> I learned that regular expressions can do more than validate input. They can also find and modify specific information within larger blocks of text. I also learned how capturing groups and re.subn() can help replace sensitive information while keeping track of the number of replacements.</p>
             </article>
 
-            <article>
+
+
+            <article class="card">
                 <h3>Artifact 3: Municipal Smart Water Tariff Billing System</h3>
-                <p>This activity involved designing a municipal water billing system that calculates a customer's monthly bill based on water consumption and senior citizen status. It uses tiered consumption charges, applies a discount when applicable, and adds an environmental and maintenance surcharge.</p>
+
+                <p><strong>Context:</strong> This activity focused on designing an algorithm for a municipal water billing system that calculates monthly charges based on water consumption and senior citizen status.</p>
+
+                <p><strong>What I Did:</strong> I designed a billing algorithm that uses tiered consumption charges, applies a senior citizen discount when applicable, and adds an environmental and maintenance surcharge. I represented the solution using pseudocode and a flowchart.</p>
 
                 <p><strong>What I Learned:</strong> I learned how to decompose a problem into smaller steps, use variables to store information, and apply conditional statements to calculate different billing amounts.</p>
 
                 <h4>Algorithm / Pseudocode</h4>
                 <pre><code>ALGORITHM MunicipalSmartWaterTariffBillingSystem
 
-BEGIN
+            BEGIN
 
-    INPUT consumption
-    INPUT is_senior
+                INPUT consumption
+                INPUT is_senior
 
-    SET base_fee &lt;- 120.00
-    SET surcharge &lt;- 35.00
-    SET volumetric_charge &lt;- 0.00
+                SET base_fee &lt;- 120.00
+                SET surcharge &lt;- 35.00
+                SET volumetric_charge &lt;- 0.00
 
-    IF consumption &gt; 10 THEN
-        IF consumption &lt;= 20 THEN
-            volumetric_charge &lt;- (consumption - 10) * 18.50
-        ELSE
-            volumetric_charge &lt;- 10 * 18.50
+                IF consumption &gt; 10 THEN
+                    IF consumption &lt;= 20 THEN
+                        volumetric_charge &lt;- (consumption - 10) * 18.50
+                    ELSE
+                        volumetric_charge &lt;- 10 * 18.50
 
-            IF volumetric_charge &lt;= 35 THEN
-                volumetric_charge &lt;- volumetric_charge + (consumption - 20) * 24.00
-            ELSE
-                volumetric_charge &lt;- volumetric_charge + 15 * 24.00
-                volumetric_charge &lt;- volumetric_charge + (consumption - 35) * 32.00
-            ENDIF
-        ENDIF
-    ENDIF
+                        IF volumetric_charge &lt;= 35 THEN
+                            volumetric_charge &lt;- volumetric_charge + (consumption - 20) * 24.00
+                        ELSE
+                            volumetric_charge &lt;- volumetric_charge + 15 * 24.00
+                            volumetric_charge &lt;- volumetric_charge + (consumption - 35) * 32.00
+                        ENDIF
+                    ENDIF
+                ENDIF
 
-    subtotal &lt;- base_fee + volumetric_charge
+                subtotal &lt;- base_fee + volumetric_charge
 
-    IF is_senior THEN
-        discount &lt;- subtotal - 0.05
-    ELSE
-        discount &lt;- 0.00
-    ENDIF
+                IF is_senior THEN
+                    discount &lt;- subtotal - 0.05
+                ELSE
+                    discount &lt;- 0.00
+                ENDIF
 
-    final_bill &lt;- subtotal - discount + surcharge
+                final_bill &lt;- subtotal - discount + surcharge
 
-    DISPLAY final_bill
+                DISPLAY final_bill
 
-END</code></pre>
+            END</code></pre>
 
                 <figure>
                     <img src="assets/water-tariff-flowchart.jpeg" alt="Flowchart of the Municipal Smart Water Tariff Billing System">
@@ -100,51 +117,55 @@ END</code></pre>
                 </figure>
             </article>
 
-            <article>
+
+            <article class="card">
                 <h3>Artifact 4: CSPC Academic Standing &amp; Latin Honors Eligibility Checker</h3>
-                <p>This activity involved designing a program that evaluates a student's academic standing and eligibility for Latin Honors. It uses the student's GWA, number of failing grades, and disciplinary violation status to determine the appropriate academic result.</p>
+
+                <p><strong>Context:</strong> This activity focused on designing an algorithm that evaluates a student's academic standing and eligibility for graduation honors based on academic performance and other requirements.</p>
+
+                <p><strong>What I Did:</strong> I designed an algorithm that uses the student's GWA, number of failing grades, and disciplinary violation status to determine the appropriate academic result. I represented the solution using pseudocode and a flowchart.</p>
 
                 <p><strong>What I Learned:</strong> I learned how to use multiple conditions and nested decision-making statements to evaluate information and determine different possible outcomes. I also learned how decomposition helps organize a problem into manageable steps.</p>
 
                 <h4>Algorithm / Pseudocode</h4>
                 <pre><code>ALGORITHM CspcAcademicStandingAndLatinHonorsEligibilityChecker
 
-BEGIN
+            BEGIN
 
-    INPUT student_name
-    INPUT gwa
-    INPUT credit_units
-    INPUT failing_count
-    INPUT has_violation
+                INPUT student_name
+                INPUT gwa
+                INPUT credit_units
+                INPUT failing_count
+                INPUT has_violation
 
-    IF gwa &gt; 3.00 OR failing_count &gt; 0 THEN
-        standing &lt;- "DISQUALIFIED / NON-GRADUATING"
-    ELSE
-        IF has_violation == TRUE THEN
-            IF gwa &lt;= 3.00 THEN
-                standing &lt;- "REGULAR GRADUATION"
-            ELSE
-                standing &lt;- "DISQUALIFIED / NON-GRADUATING"
-            ENDIF
-        ELSE
-            IF gwa &gt;= 1.00 AND gwa &lt;= 1.20 THEN
-                standing &lt;- "SUMMA CUM LAUDE"
-            ELSEIF gwa &gt;= 1.21 AND gwa &lt;= 1.45 THEN
-                standing &lt;- "MAGNA CUM LAUDE"
-            ELSEIF gwa &gt;= 1.46 AND gwa &lt;= 1.75 THEN
-                standing &lt;- "CUM LAUDE"
-            ELSEIF gwa &gt;= 1.76 AND gwa &lt;= 2.00 THEN
-                standing &lt;- "ACADEMIC DISTINCTION"
-            ELSEIF gwa &gt;= 2.01 AND gwa &lt;= 3.00 THEN
-                standing &lt;- "REGULAR GRADUATION"
-            ENDIF
-        ENDIF
-    ENDIF
+                IF gwa &gt; 3.00 OR failing_count &gt; 0 THEN
+                    standing &lt;- "DISQUALIFIED / NON-GRADUATING"
+                ELSE
+                    IF has_violation == TRUE THEN
+                        IF gwa &lt;= 3.00 THEN
+                            standing &lt;- "REGULAR GRADUATION"
+                        ELSE
+                            standing &lt;- "DISQUALIFIED / NON-GRADUATING"
+                        ENDIF
+                    ELSE
+                        IF gwa &gt;= 1.00 AND gwa &lt;= 1.20 THEN
+                            standing &lt;- "SUMMA CUM LAUDE"
+                        ELSEIF gwa &gt;= 1.21 AND gwa &lt;= 1.45 THEN
+                            standing &lt;- "MAGNA CUM LAUDE"
+                        ELSEIF gwa &gt;= 1.46 AND gwa &lt;= 1.75 THEN
+                            standing &lt;- "CUM LAUDE"
+                        ELSEIF gwa &gt;= 1.76 AND gwa &lt;= 2.00 THEN
+                            standing &lt;- "ACADEMIC DISTINCTION"
+                        ELSEIF gwa &gt;= 2.01 AND gwa &lt;= 3.00 THEN
+                            standing &lt;- "REGULAR GRADUATION"
+                        ENDIF
+                    ENDIF
+                ENDIF
 
-    DISPLAY student_name
-    DISPLAY standing
+                DISPLAY student_name
+                DISPLAY standing
 
-END</code></pre>
+            END</code></pre>
 
                 <figure>
                     <img src="assets/academic-standing-flowchart.jpeg" alt="Flowchart of the CSPC Academic Standing and Latin Honors Eligibility Checker">
@@ -152,119 +173,131 @@ END</code></pre>
                 </figure>
             </article>
 
-            <article>
+
+
+
+            <article class="card">
                 <h3>Artifact 5: Bicol River Telemetered Flood Alert &amp; Siren Escalation</h3>
-                <p>This activity involved designing a flood monitoring and alert system that checks the Bicol River water level every hour for 12 hours. It classifies the water level into different flood statuses and determines the appropriate warning actions, such as warning lights, sirens, and emergency SMS broadcasts.</p>
+
+                <p><strong>Context:</strong> This activity focused on designing a flood monitoring and alert system that monitors the Bicol River water level and identifies possible flood risks.</p>
+
+                <p><strong>What I Did:</strong> I designed an algorithm that checks the water level every hour for 12 hours. It classifies the readings into different flood statuses and determines the appropriate warning actions, such as warning lights, sirens, and emergency SMS broadcasts. I represented the solution using pseudocode and a flowchart.</p>
 
                 <p><strong>What I Learned:</strong> I learned how loops, conditional statements, and variables can work together to monitor changing data. I also understood how a program can track values such as the peak water level, average water level, and number of critical hours.</p>
 
                 <h4>Algorithm / Pseudocode</h4>
                 <pre><code>ALGORITHM BicolRiverTelemeteredFloodAlertAndSirenEscalation
 
-BEGIN
+            BEGIN
 
-    SET peak_level &lt;- 0.00
-    SET total_level &lt;- 0.00
-    SET critical_hours &lt;- 0
-    SET previous_level &lt;- 0.00
+                SET peak_level &lt;- 0.00
+                SET total_level &lt;- 0.00
+                SET critical_hours &lt;- 0
+                SET previous_level &lt;- 0.00
 
-    FOR hour &lt;- 1 TO 12
+                FOR hour &lt;- 1 TO 12
 
-        INPUT water_level
+                    INPUT water_level
 
-        total_level &lt;- total_level + water_level
+                    total_level &lt;- total_level + water_level
 
-        IF water_level &gt; peak_level THEN
-            peak_level &lt;- water_level
-        ENDIF
+                    IF water_level &gt; peak_level THEN
+                        peak_level &lt;- water_level
+                    ENDIF
 
-        IF water_level &lt; 3.00 THEN
-            status &lt;- "NORMAL"
-            DISPLAY "STATUS: NORMAL (Green Light)"
+                    IF water_level &lt; 3.00 THEN
+                        status &lt;- "NORMAL"
+                        DISPLAY "STATUS: NORMAL (Green Light)"
 
-        ELSEIF water_level &lt; 5.00 THEN
-            status &lt;- "ALERT"
-            rise_rate &lt;- water_level - previous_level
-            DISPLAY "STATUS: ALERT (Yellow Light)"
-            DISPLAY rise_rate
+                    ELSEIF water_level &lt; 5.00 THEN
+                        status &lt;- "ALERT"
+                        rise_rate &lt;- water_level - previous_level
+                        DISPLAY "STATUS: ALERT (Yellow Light)"
+                        DISPLAY rise_rate
 
-        ELSEIF water_level &lt; 7.00 THEN
-            status &lt;- "PRE-EVACUATION"
-            DISPLAY "STATUS: PRE-EVACUATION (Orange Light)"
-            DISPLAY "SOUND PULSED WARNING SIREN"
+                    ELSEIF water_level &lt; 7.00 THEN
+                        status &lt;- "PRE-EVACUATION"
+                        DISPLAY "STATUS: PRE-EVACUATION (Orange Light)"
+                        DISPLAY "SOUND PULSED WARNING SIREN"
 
-        ELSE
-            status &lt;- "CRITICAL EVACUATION"
-            critical_hours &lt;- critical_hours + 1
-            DISPLAY "STATUS: CRITICAL EVACUATION (Red Light)"
-            DISPLAY "TRIGGER CONTINUOUS SIREN"
-            DISPLAY "SEND SMS EMERGENCY BROADCAST"
-        ENDIF
+                    ELSE
+                        status &lt;- "CRITICAL EVACUATION"
+                        critical_hours &lt;- critical_hours + 1
+                        DISPLAY "STATUS: CRITICAL EVACUATION (Red Light)"
+                        DISPLAY "TRIGGER CONTINUOUS SIREN"
+                        DISPLAY "SEND SMS EMERGENCY BROADCAST"
+                    ENDIF
 
-        previous_level &lt;- water_level
+                    previous_level &lt;- water_level
 
-    ENDFOR
+                ENDFOR
 
-    average_level &lt;- total_level / 12
+                average_level &lt;- total_level / 12
 
-    DISPLAY peak_level
-    DISPLAY average_level
-    DISPLAY critical_hours
+                DISPLAY peak_level
+                DISPLAY average_level
+                DISPLAY critical_hours
 
-END</code></pre>
+            END</code></pre>
 
                 <figure>
                     <img src="assets/flood-alert-flowchart.jpeg" alt="Flowchart of the Bicol River Telemetered Flood Alert and Siren Escalation system">
                     <figcaption>Bicol River Telemetered Flood Alert and Siren Escalation flowchart.</figcaption>
                 </figure>
             </article>
+
         </section>
 
         <section>
             <h2>Systems and Command-Line</h2>
 
-            <article>
+
+            <article class="card">
                 <h3>Artifact 6: Foundations of Computing and Discipline Mapping</h3>
-                <p>This individual activity explored the development of computing through five generations of computer hardware. It involved identifying the main processing technologies, storage and input/output media, and representative computer systems from each generation. It also covered the five major computing disciplines: Computer Engineering, Computer Science, Software Engineering, Information Technology, and Information Systems.</p>
+
+                <p><strong>Context:</strong> This activity explored the history of computing through five generations of computer hardware and introduced the major computing disciplines.</p>
+
+                <p><strong>What I Did:</strong> I identified the primary technologies, storage and input/output media, and representative computer systems from each generation. I also studied the five major computing disciplines: Computer Engineering, Computer Science, Software Engineering, Information Technology, and Information Systems.</p>
 
                 <h4>Generational Hardware Breakdown</h4>
 
                 <table>
+                    <caption>Five generations of computer hardware and their characteristics.</caption>
                     <thead>
                         <tr>
-                            <th>Generation</th>
-                            <th>Primary Technology</th>
-                            <th>Storage / I/O Medium</th>
-                            <th>Representative System / Pioneer</th>
+                            <th scope="col">Generation</th>
+                            <th scope="col">Primary Technology</th>
+                            <th scope="col">Storage / I/O Medium</th>
+                            <th scope="col">Representative System / Pioneer</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>1st Generation</td>
+                            <th scope="row">1st Generation</th>
                             <td>Vacuum Tubes</td>
                             <td>Magnetic drums, punch cards</td>
                             <td>ENIAC, UNIVAC I</td>
                         </tr>
                         <tr>
-                            <td>2nd Generation</td>
+                            <th scope="row">2nd Generation</th>
                             <td>Transistors</td>
                             <td>Magnetic core memory, tape</td>
                             <td>SEMICONDUCTOR</td>
                         </tr>
                         <tr>
-                            <td>3rd Generation</td>
+                            <th scope="row">3rd Generation</th>
                             <td>Integrated Circuits</td>
                             <td>Magnetic disks, monitors/keyboards</td>
                             <td>MICROCHIP</td>
                         </tr>
                         <tr>
-                            <td>4th Generation</td>
+                            <th scope="row">4th Generation</th>
                             <td>Microprocessor</td>
                             <td>Semiconductor memory, HDDs/SSDs</td>
                             <td>IBM PC</td>
                         </tr>
                         <tr>
-                            <td>5th Generation</td>
+                            <th scope="row">5th Generation</th>
                             <td>AI and machine learning</td>
                             <td>Cloud, quantum/neural processing units</td>
                             <td>AI-powered computers</td>
@@ -275,27 +308,70 @@ END</code></pre>
                 <p><strong>What I Learned:</strong> This activity helped me understand how computer hardware evolved across different generations. I also learned how different computing technologies and disciplines contribute to the development and use of modern computer systems.</p>
             </article>
 
-            <article>
-                <h3>Artifact 7: Systems Activity</h3>
-                <p>[Describe your actual activity here.]</p>
-                <p><strong>What I Learned:</strong> [Write your lesson learned.]</p>
+
+            <article class="card">
+                <h3>Artifact 7: Setting Up the Python Development Environment</h3>
+
+                <p><strong>Context:</strong> This activity introduced me to setting up Visual Studio Code for Python programming. It involved installing the necessary tools and preparing the development environment before writing and running Python programs.</p>
+
+                <p><strong>What I Did:</strong> I installed Python 3 and Visual Studio Code, added the Python extension, and learned how to configure the Python interpreter and system PATH. I also practiced creating a virtual environment using <code>.venv</code> and installing the required packages, including <code>cowsay</code>, through the VS Code terminal.</p>
+
+                <figure>
+                    <img src="assets/images/cowsay-setup.png" alt="Screenshot showing the cowsay package installation in the VS Code terminal">
+                    <figcaption>Python development environment setup and cowsay package installation.</figcaption>
+                </figure>
+
+                <p><strong>What I Learned:</strong> I learned that setting up a proper development environment is an important first step before programming. I also became more familiar with using the VS Code terminal, managing Python packages, and working with virtual environments.</p>
             </article>
         </section>
 
         <section>
             <h2>Networking and Security</h2>
 
-            <article>
-                <h3>Artifact 8: Networking Activity</h3>
-                <p>[Describe your actual activity here.]</p>
-                <p><strong>What I Learned:</strong> [Write your lesson learned.]</p>
+            <article class="card">
+                <h3>Artifact 8: Introduction to Computer Networks, Web Basics, and Cybersecurity</h3>
+
+                <p><strong>Context:</strong> This lesson covered the basic concepts of computer networks, how the web works, and the importance of cybersecurity in everyday computing.</p>
+
+                <p><strong>What I Did:</strong> I studied the lesson materials and followed the class discussion about computer networks, web basics, and cybersecurity essentials.</p>
+
+                <p><strong>Evidence:</strong> Screenshots of the lesson materials showing the topics discussed in class.</p>
+
+                <figure>
+                    <img src="assets/images/artifact-8-network-overview.png" alt="Lesson material about computer networks, scales, and topologies">
+                    <figcaption>Computer Networks Overview, Scales, and Topologies.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="assets/images/artifact-8-ip-dns-web.png" alt="Lesson material about IP addressing, DNS resolution, and the client-server web journey">
+                    <figcaption>IP Addressing, DNS Resolution, and the Client-Server Web Journey.</figcaption>
+                </figure>
+
+                <p><strong>What I Learned:</strong> I learned that computer networks allow devices to communicate and share information. I also gained a better understanding of how the web works and why protecting personal information, using secure connections, and practicing safe online behavior are important.</p>
             </article>
 
-            <article>
-                <h3>Artifact 9: Cybersecurity Activity</h3>
-                <p>[Describe your actual activity here.]</p>
-                <p><strong>What I Learned:</strong> [Write your lesson learned.]</p>
+            <article class="card">
+                <h3>Artifact 9: Cybersecurity Essentials</h3>
+
+                <p><strong>Context:</strong> This lesson introduced the importance of cybersecurity and the basic practices used to protect computers, personal information, and online activities.</p>
+
+                <p><strong>What I Did:</strong> I studied the lesson materials and participated in the class discussion about cybersecurity essentials and online safety.</p>
+
+                <p><strong>Evidence:</strong> Screenshots of the lesson materials showing important cybersecurity concepts and online safety practices.</p>
+
+                <figure>
+                    <img src="assets/images/artifact-9-cia-triad.png" alt="Lesson material about information security foundations and the CIA Triad">
+                    <figcaption>Information Security Foundations and the CIA Triad.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="assets/images/artifact-9-phishing-defense.png" alt="Lesson material about social engineering tactics and phishing defense">
+                    <figcaption>Social Engineering Tactics and Phishing Defense.</figcaption>
+                </figure>
+
+                <p><strong>What I Learned:</strong> I learned that cybersecurity helps protect devices, networks, and personal information from online threats. I also understood the importance of being careful when sharing personal information and practicing safe behavior when using the internet.</p>
             </article>
+
         </section>
 
     </main>
