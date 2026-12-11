@@ -272,3 +272,32 @@ main section h2 {
         flex-direction: column;
     }
 }
+
+
+/* Prevent horizontal overflow on small screens */
+main,
+section,
+article,
+figure {
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* Keep wide content inside the page */
+pre {
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Allow long text to wrap */
+p,
+figcaption {
+    overflow-wrap: anywhere;
+}
