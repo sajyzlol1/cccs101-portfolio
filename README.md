@@ -2,6 +2,12 @@
 
 ## CCCS 101 - Web-Based E-Portfolio
 
+### Student Information
+**Student Name:** Jasmine Mae A. Viñas  
+**Section:** BSCS 1A  
+**GitHub Repository:** https://github.com/sajyzlol1/cccs101-portfolio  
+**Live E-Portfolio:** https://sajyzlol1.github.io/cccs101-portfolio/
+
 ### Project Description
 This website is my personal learning portfolio for CCCS 101. It showcases my learning experiences, projects, reflections, and understanding of different computing domains.
 
@@ -28,7 +34,6 @@ This website is my personal learning portfolio for CCCS 101. It showcases my lea
 - `contact.html`
 - `css/style.css`
 - `assets/`
-- `evidence/`
 
 ### How to Run
 1. Download or clone this repository.
