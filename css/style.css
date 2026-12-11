@@ -208,3 +208,67 @@ nav a:focus-visible {
 .contact-page section {
     width: 100%;
 }
+
+figure {
+    margin: 20px 0;
+    max-width: 100%;
+}
+
+figure img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Projects page artifact spacing */
+main section article {
+    margin-bottom: 60px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #dce2e8;
+}
+
+main section article h3 {
+    margin-bottom: 18px;
+}
+
+main section article h4 {
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+main section h2 {
+    margin-bottom: 30px;
+}
+
+/* Benefits and Risks boxes */
+.benefits-risks-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.benefits-box,
+.risks-box {
+    flex: 1;
+    padding: 25px;
+    border-radius: 10px;
+    background-color: #f4f6f9;
+}
+
+.benefits-box h3,
+.risks-box h3 {
+    margin-bottom: 18px;
+}
+
+.benefits-box li,
+.risks-box li {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .benefits-risks-container {
+        flex-direction: column;
+    }
+}
