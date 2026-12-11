@@ -12,36 +12,60 @@
 
     <a href="#main-content" class="skip-link">Skip to Main Content</a>
 
-    <header>
-    <h1>My Learning Portfolio</h1>
-    <p>CCCS 101 - Web-Based E-Portfolio</p>
+    <header class="site-header">
+        <div class="header-content">
+            <a href="index.html" class="site-logo">My Portfolio<span>.</span></a>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="domains.html">Domains</a></li>
-            <li><a href="reflections.html">Reflections</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="domains.html">Domains</a></li>
+                    <li><a href="reflections.html">Reflections</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-    <main id="main-content" tabindex="-1">  
-        <section>
-            <h2>Welcome to My Portfolio!</h2>
-            <p>
-                Welcome to my personal learning portfolio.
-                This website showcases my activities, projects,
-                reflections, and learning experiences throughout
-                the course.
-            </p>
+    <main id="main-content" tabindex="-1">
+        <section class="hero">
+            <div class="hero-content">
+                <p class="hero-label">CCCS 101 • WEB-BASED E-PORTFOLIO</p>
+
+                <h1>
+                    Learning, Building,
+                    <span>and Growing.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Welcome to my personal learning portfolio.
+                    This is where I document my activities, projects,
+                    reflections, and experiences throughout my
+                    Introduction to Computing journey.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn btn-primary">
+                        Explore My Projects
+                    </a>
+
+                    <a href="about.html" class="btn btn-outline">
+                        About Me
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="assets/images/profile.png"
+                    alt="My personal profile photo">
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 My Learning Portfolio</p>
+        <p>&copy; 2026 My Learning Portfolio. All rights reserved.</p>
     </footer>
 
 </body>
