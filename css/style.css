@@ -637,3 +637,42 @@ main a {
     overflow-wrap: anywhere;
     word-break: normal;
 }
+
+
+/* Benefits and Risks Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+}
+
+caption {
+    padding: 12px;
+    font-weight: bold;
+    color: var(--secondary-color);
+    text-align: left;
+}
+
+th,
+td {
+    border: 1px solid var(--border-color);
+    padding: 15px;
+    text-align: left;
+    vertical-align: top;
+}
+
+thead th {
+    background-color: var(--surface-hover);
+    color: var(--secondary-color);
+}
+
+tbody th {
+    color: var(--primary-color);
+    width: 20%;
+}
+
+tbody tr:hover {
+    background-color: var(--surface-hover);
+}
