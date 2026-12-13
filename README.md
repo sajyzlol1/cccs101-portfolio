@@ -8,8 +8,7 @@
 **GitHub Repository:** https://github.com/sajyzlol1/cccs101-portfolio  
 **Live E-Portfolio:** https://sajyzlol1.github.io/cccs101-portfolio/
 
-### Project Links
-**Live Website:** https://sajyzlol1.github.io/cccs101-portfolio/
+### Project Link
 **YouTube Video Demonstration:** https://youtu.be/x0dxktnikQE
 
 ### Project Description
